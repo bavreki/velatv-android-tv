@@ -1,4 +1,4 @@
-﻿# VelaTV â€” Native Telegram, NAS (SMB), WebDAV & Google Drive Video Player for Android TV, Google TV & Android Phones
+# VelaTV â€” Native Telegram, NAS (SMB), WebDAV & Google Drive Video Player for Android TV, Google TV & Android Phones
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Download_VelaTV-0284c7?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.velatv.app)
 [![Official Website](https://img.shields.io/badge/Website-velatv.org-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://velatv.org)
